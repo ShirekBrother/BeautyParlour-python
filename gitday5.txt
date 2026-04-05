@@ -1,0 +1,11 @@
+Some terom related to the git and gitHub
+
+Local (PC)
+remote (Github)
+remote url
+ssh-keygen
+public and private key
+repository (repo)
+push
+pull
+gitignore
