@@ -21,7 +21,8 @@ print(bool(""))
 
 a="24"
 b=6
-print(int(a)+b)
+c=6
+print(int(a)+b+c)
 
 
 print(0.1+0.2)
